@@ -1,0 +1,7 @@
+# Dữ liệu tải bằng scripts/download_data.py, không đưa lên GitHub
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
